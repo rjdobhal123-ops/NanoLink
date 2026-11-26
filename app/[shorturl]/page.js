@@ -1,6 +1,7 @@
 import { notFound, redirect } from "next/navigation"
 import clientPromise from "@/lib/mongodb"
 
+export const instant = false;
 
 export default async function Page({ params }) {
     const shorturl = (await params).shorturl
